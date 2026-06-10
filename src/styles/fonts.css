@@ -1,0 +1,15 @@
+/* Noto Sans (Latin / numbers / symbols) + Noto Sans Arabic (Arabic glyphs).
+   Google Fonts sets unicode-range so the browser auto-picks the right family
+   per character — no manual switching needed when the page flips to RTL. */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;500;600;700;800&family=Noto+Sans+Arabic:wght@300;400;500;600;700;800&display=swap');
+
+/* The Figma export references font-family names like `Noto_Sans:Regular`,
+   which don't exist as real font families — the browser silently fell back
+   to the system sans (and on Arabic pages, the system Arabic font instead of
+   Noto Sans Arabic). This rule forces Noto Sans across every element so the
+   platform looks consistent in EN and AR. */
+*,
+*::before,
+*::after {
+  font-family: 'Noto Sans', 'Noto Sans Arabic', system-ui, -apple-system, sans-serif !important;
+}

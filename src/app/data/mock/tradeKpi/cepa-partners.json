@@ -1,0 +1,52 @@
+[
+  {
+    "country": "Colombia",
+    "code": "CO",
+    "agreementType": "FTA",
+    "effectiveDate": "Nov 2023",
+    "tradeValue2024": 3.8,
+    "growthPct": 22.6,
+    "growthPeriod": "2022 vs 2024",
+    "yearlyTrend": [2.1, 2.5, 2.7, 3.1, 3.4, 3.8]
+  },
+  {
+    "country": "Turkey",
+    "code": "TR",
+    "agreementType": "CEPA",
+    "effectiveDate": "Sep 2024",
+    "tradeValue2024": 142.7,
+    "growthPct": 9.5,
+    "growthPeriod": "2022 vs 2024",
+    "yearlyTrend": [95.0, 105.4, 115.6, 125.2, 130.3, 142.7]
+  },
+  {
+    "country": "Georgia",
+    "code": "GE",
+    "agreementType": "CEPA",
+    "effectiveDate": "Sep 2024",
+    "tradeValue2024": 4.2,
+    "growthPct": 18.3,
+    "growthPeriod": "2022 vs 2024",
+    "yearlyTrend": [1.8, 2.1, 2.5, 2.9, 3.6, 4.2]
+  },
+  {
+    "country": "Indonesia",
+    "code": "ID",
+    "agreementType": "CEPA",
+    "effectiveDate": "Sep 2023",
+    "tradeValue2024": 158.3,
+    "growthPct": 11.8,
+    "growthPeriod": "2022 vs 2024",
+    "yearlyTrend": [105.4, 112.1, 118.6, 130.2, 141.6, 158.3]
+  },
+  {
+    "country": "India",
+    "code": "IN",
+    "agreementType": "CEPA",
+    "effectiveDate": "May 2022",
+    "tradeValue2024": 386.5,
+    "growthPct": 14.2,
+    "growthPeriod": "2022 vs 2024",
+    "yearlyTrend": [220.5, 245.2, 268.4, 295.8, 338.4, 386.5]
+  }
+]

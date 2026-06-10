@@ -1,0 +1,17 @@
+[
+  { "year": 2010, "totalTrade": 1132.4, "totalExports": 415.6, "reExports": 308.1, "imports": 716.8 },
+  { "year": 2011, "totalTrade": 1287.2, "totalExports": 478.3, "reExports": 348.9, "imports": 808.9 },
+  { "year": 2012, "totalTrade": 1346.8, "totalExports": 502.7, "reExports": 370.5, "imports": 844.1 },
+  { "year": 2013, "totalTrade": 1392.5, "totalExports": 524.1, "reExports": 384.2, "imports": 868.4 },
+  { "year": 2014, "totalTrade": 1407.9, "totalExports": 537.4, "reExports": 394.7, "imports": 870.5 },
+  { "year": 2015, "totalTrade": 1316.2, "totalExports": 491.8, "reExports": 369.3, "imports": 824.4 },
+  { "year": 2016, "totalTrade": 1268.7, "totalExports": 472.5, "reExports": 356.2, "imports": 796.2 },
+  { "year": 2017, "totalTrade": 1303.4, "totalExports": 489.2, "reExports": 368.9, "imports": 814.2 },
+  { "year": 2018, "totalTrade": 1376.1, "totalExports": 516.7, "reExports": 388.4, "imports": 859.4 },
+  { "year": 2019, "totalTrade": 1452.8, "totalExports": 547.3, "reExports": 408.2, "imports": 905.5 },
+  { "year": 2020, "totalTrade": 1242.6, "totalExports": 461.5, "reExports": 335.7, "imports": 781.1 },
+  { "year": 2021, "totalTrade": 1432.9, "totalExports": 553.2, "reExports": 401.8, "imports": 879.7 },
+  { "year": 2022, "totalTrade": 1543.7, "totalExports": 603.4, "reExports": 438.6, "imports": 940.3 },
+  { "year": 2023, "totalTrade": 1487.5, "totalExports": 644.8, "reExports": 453.2, "imports": 842.7 },
+  { "year": 2024, "totalTrade": 1542.8, "totalExports": 681.4, "reExports": 467.2, "imports": 861.4 }
+]

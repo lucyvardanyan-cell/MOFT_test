@@ -1,0 +1,18 @@
+[
+  { "rank": 1,  "country": "China",          "code": "CN", "totalTrade": 374.8, "exports": 102.6, "imports": 272.2, "growthPct":  8.4, "share": 24.3 },
+  { "rank": 2,  "country": "India",          "code": "IN", "totalTrade": 386.5, "exports": 153.1, "imports": 233.4, "growthPct": 14.2, "share": 25.1, "agreementType": "CEPA" },
+  { "rank": 3,  "country": "United States",  "code": "US", "totalTrade": 165.2, "exports":  68.4, "imports":  96.8, "growthPct":  5.7, "share": 10.7 },
+  { "rank": 4,  "country": "Saudi Arabia",   "code": "SA", "totalTrade": 158.3, "exports":  82.5, "imports":  75.8, "growthPct":  6.9, "share": 10.3 },
+  { "rank": 5,  "country": "Turkey",         "code": "TR", "totalTrade": 142.7, "exports":  61.2, "imports":  81.5, "growthPct":  9.5, "share":  9.3, "agreementType": "CEPA" },
+  { "rank": 6,  "country": "Japan",          "code": "JP", "totalTrade": 118.5, "exports":  52.1, "imports":  66.4, "growthPct":  3.2, "share":  7.7 },
+  { "rank": 7,  "country": "Israel",         "code": "IL", "totalTrade": 113.4, "exports":  47.8, "imports":  65.6, "growthPct":  7.3, "share":  7.3 },
+  { "rank": 8,  "country": "Iraq",           "code": "IQ", "totalTrade": 102.6, "exports":  61.4, "imports":  41.2, "growthPct":  4.8, "share":  6.6 },
+  { "rank": 9,  "country": "Germany",        "code": "DE", "totalTrade":  97.8, "exports":  38.2, "imports":  59.6, "growthPct":  2.4, "share":  6.3 },
+  { "rank": 10, "country": "United Kingdom", "code": "GB", "totalTrade":  91.4, "exports":  41.5, "imports":  49.9, "growthPct":  4.1, "share":  5.9 },
+  { "rank": 11, "country": "Indonesia",      "code": "ID", "totalTrade":  88.7, "exports":  35.6, "imports":  53.1, "growthPct": 11.8, "share":  5.7, "agreementType": "CEPA" },
+  { "rank": 12, "country": "Cambodia",       "code": "KH", "totalTrade":  87.6, "exports":  40.8, "imports":  46.8, "growthPct": 18.4, "share":  5.7, "agreementType": "CEPA" },
+  { "rank": 13, "country": "South Korea",    "code": "KR", "totalTrade":  82.3, "exports":  31.2, "imports":  51.1, "growthPct":  3.8, "share":  5.3 },
+  { "rank": 14, "country": "Switzerland",    "code": "CH", "totalTrade":  78.9, "exports":  44.5, "imports":  34.4, "growthPct":  1.7, "share":  5.1 },
+  { "rank": 15, "country": "Singapore",      "code": "SG", "totalTrade":  74.5, "exports":  32.1, "imports":  42.4, "growthPct":  6.2, "share":  4.8 },
+  { "rank": 16, "country": "Egypt",          "code": "EG", "totalTrade":  68.2, "exports":  38.7, "imports":  29.5, "growthPct":  8.9, "share":  4.4 }
+]

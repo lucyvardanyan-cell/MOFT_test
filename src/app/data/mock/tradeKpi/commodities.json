@@ -1,0 +1,18 @@
+[
+  { "rank":  1, "hsChapter": "27",    "category": "Mineral Fuel & Oils",       "totalTrade": 312.4, "exports": 197.6, "reExports":  48.2, "imports": 114.8, "growthPct":  4.8, "growth3yrCagr":  6.8, "share": 20.2, "bucket": "sweetSpot" },
+  { "rank":  2, "hsChapter": "71",    "category": "Pearls & Precious Metals",  "totalTrade": 268.7, "exports": 148.3, "reExports": 102.7, "imports": 120.4, "growthPct":  9.6, "growth3yrCagr": 14.5, "share": 17.4, "bucket": "sweetSpot" },
+  { "rank":  3, "hsChapter": "84-85", "category": "Machinery & Electrical",    "totalTrade": 184.5, "exports":  72.4, "reExports":  41.8, "imports": 112.1, "growthPct":  7.2, "growth3yrCagr":  9.4, "share": 12.0, "bucket": "sweetSpot" },
+  { "rank":  4, "hsChapter": "86-89", "category": "Transport Equipment",       "totalTrade": 128.3, "exports":  51.6, "reExports":  28.4, "imports":  76.7, "growthPct":  5.4, "growth3yrCagr":  7.1, "share":  8.3 },
+  { "rank":  5, "hsChapter": "72-83", "category": "Base Metals & Articles",    "totalTrade":  94.8, "exports":  38.2, "reExports":  18.6, "imports":  56.6, "growthPct":  3.1, "growth3yrCagr":  4.2, "share":  6.1 },
+  { "rank":  6, "hsChapter": "28-38", "category": "Chemical Products",         "totalTrade":  82.7, "exports":  31.8, "reExports":  14.5, "imports":  50.9, "growthPct":  6.7, "growth3yrCagr":  8.9, "share":  5.4 },
+  { "rank":  7, "hsChapter": "39-40", "category": "Plastics & Rubber",         "totalTrade":  71.6, "exports":  28.4, "reExports":  12.3, "imports":  43.2, "growthPct":  4.2, "growth3yrCagr":  5.7, "share":  4.6 },
+  { "rank":  8, "hsChapter": "01-05", "category": "Live Animals & Products",   "totalTrade":  62.8, "exports":  18.9, "reExports":   8.4, "imports":  43.9, "growthPct":  8.3, "growth3yrCagr": 11.2, "share":  4.1 },
+  { "rank":  9, "hsChapter": "06-14", "category": "Vegetable Products",        "totalTrade":  54.3, "exports":  16.7, "reExports":   7.2, "imports":  37.6, "growthPct":  6.1, "growth3yrCagr":  8.4, "share":  3.5 },
+  { "rank": 10, "hsChapter": "41-43", "category": "Hides & Leather",           "totalTrade":  46.2, "exports":  19.3, "reExports":   8.1, "imports":  26.9, "growthPct":  2.8, "growth3yrCagr":  3.6, "share":  3.0 },
+  { "rank": 11, "hsChapter": "50-63", "category": "Textiles & Apparel",        "totalTrade":  42.7, "exports":  18.4, "reExports":   9.4, "imports":  24.3, "growthPct":  5.9, "growth3yrCagr": 11.8, "share":  2.8, "bucket": "emerging" },
+  { "rank": 12, "hsChapter": "44-49", "category": "Wood, Paper & Articles",    "totalTrade":  38.5, "exports":  13.6, "reExports":   5.9, "imports":  24.9, "growthPct":  3.4, "growth3yrCagr":  4.8, "share":  2.5 },
+  { "rank": 13, "hsChapter": "15",    "category": "Animal/Vegetable Fats",     "totalTrade":  34.2, "exports":  12.1, "reExports":   4.7, "imports":  22.1, "growthPct":  4.7, "growth3yrCagr":  6.3, "share":  2.2 },
+  { "rank": 14, "hsChapter": "17",    "category": "Sugars & Confectionery",    "totalTrade":  29.6, "exports":  11.8, "reExports":   5.3, "imports":  17.8, "growthPct":  6.5, "growth3yrCagr": 13.4, "share":  1.9, "bucket": "emerging" },
+  { "rank": 15, "hsChapter": "90-92", "category": "Optical/Medical Instr.",    "totalTrade":  25.4, "exports":   9.6, "reExports":   4.2, "imports":  15.8, "growthPct":  5.2, "growth3yrCagr":  9.1, "share":  1.6 },
+  { "rank": 16, "hsChapter": "64-67", "category": "Footwear & Accessories",    "totalTrade":  21.8, "exports":   8.3, "reExports":   3.6, "imports":  13.5, "growthPct":  4.1, "growth3yrCagr": 18.6, "share":  1.4, "bucket": "emerging" }
+]

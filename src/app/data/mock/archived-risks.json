@@ -1,0 +1,41 @@
+[
+  {
+    "id": 101,
+    "title": "Baltic Sea Port Strikes",
+    "titleKey": "riskList.balticStrikes",
+    "categoryKey": "risk.category.supplyChain",
+    "severity": "Moderate",
+    "category": "Supply Chain",
+    "dismissedBy": "Sarah Johnson",
+    "dismissedOn": "2026-02-25 14:30 UTC",
+    "reason": "Strike has been resolved. Port operations resumed to normal capacity. All delayed shipments cleared.",
+    "impactedGoods": 12,
+    "scope": "global"
+  },
+  {
+    "id": 102,
+    "title": "Australia Wheat Harvest Delay",
+    "titleKey": "riskList.australiaWheat",
+    "categoryKey": "risk.category.agriculture",
+    "severity": "Low",
+    "category": "Agriculture",
+    "dismissedBy": "Michael Chen",
+    "dismissedOn": "2026-02-18 10:15 UTC",
+    "reason": "Harvest completed successfully despite initial delays. Export commitments met on schedule.",
+    "impactedGoods": 7,
+    "scope": "uae"
+  },
+  {
+    "id": 103,
+    "title": "Panama Canal Water Level Alert",
+    "titleKey": "riskList.panamaCanalWater",
+    "categoryKey": "risk.category.supplyChain",
+    "severity": "Low",
+    "category": "Supply Chain",
+    "dismissedBy": "Sarah Johnson",
+    "dismissedOn": "2026-01-30 16:45 UTC",
+    "reason": "Water levels stabilized after seasonal rainfall. Canal authority confirmed normal operations.",
+    "impactedGoods": 5,
+    "scope": "global"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  { "month": 1,  "totalTrade": 122.4, "nonOilExports": 31.8, "reExports": 36.2, "imports": 65.4 },
+  { "month": 2,  "totalTrade": 118.9, "nonOilExports": 30.5, "reExports": 35.1, "imports": 64.2 },
+  { "month": 3,  "totalTrade": 132.7, "nonOilExports": 34.1, "reExports": 39.8, "imports": 70.6 },
+  { "month": 4,  "totalTrade": 125.3, "nonOilExports": 32.4, "reExports": 37.5, "imports": 67.1 },
+  { "month": 5,  "totalTrade": 129.6, "nonOilExports": 33.8, "reExports": 38.6, "imports": 69.3 },
+  { "month": 6,  "totalTrade": 127.2, "nonOilExports": 32.9, "reExports": 37.9, "imports": 68.1 },
+  { "month": 7,  "totalTrade": 134.5, "nonOilExports": 34.7, "reExports": 40.4, "imports": 71.2 },
+  { "month": 8,  "totalTrade": 131.8, "nonOilExports": 34.0, "reExports": 39.5, "imports": 69.8 },
+  { "month": 9,  "totalTrade": 128.4, "nonOilExports": 33.2, "reExports": 38.4, "imports": 68.4 },
+  { "month": 10, "totalTrade": 136.8, "nonOilExports": 35.4, "reExports": 41.1, "imports": 72.4 },
+  { "month": 11, "totalTrade": 133.5, "nonOilExports": 34.5, "reExports": 39.9, "imports": 70.8 },
+  { "month": 12, "totalTrade": 141.7, "nonOilExports": 36.8, "reExports": 42.6, "imports": 74.7 }
+]
